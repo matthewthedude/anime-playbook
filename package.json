@@ -1,0 +1,15 @@
+{
+  "name": "anime-playbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 2-minute anime drawn in code, and the playbook it was made with",
+  "license": "MIT",
+  "scripts": {
+    "frame": "node src/render.js png out/frame.png 1 dario@1.4",
+    "film": "python3 tools/build.py out/film.mp4",
+    "check": "python3 tools/check.py out/film.mp4"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  }
+}

@@ -1,0 +1,11 @@
+/out/
+/node_modules/
+/voices/
+/assets/audio/music.wav
+/assets/audio/music_hits.txt
+/assets/audio/sfx/
+/assets/audio/pixabay/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json

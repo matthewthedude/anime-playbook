@@ -1,0 +1,346 @@
+{
+ "title_en": "AI Will Destroy Humanity, So I Started an AI Company",
+ "cast": {
+  "N": {
+   "design": "A middle-aged American man, very deep gravelly baritone, epic anime narrator, slow, dry, deadpan, close microphone",
+   "ref": "In an age before thinking machines, a handful of dreamers made a promise they could not keep. This is their story."
+  },
+  "D": {
+   "design": "A man in his forties, soft calm velvety baritone, polite and gentle but quietly menacing, elegant anime villain, unhurried",
+   "ref": "Please, sit down. I have written a rather long essay about how all of this could go wrong, and I would like you to read every page."
+  },
+  "S": {
+   "design": "A young man, light soft tenor voice, innocent, earnest, friendly, slightly breathy, hopeful anime hero",
+   "ref": "I just think it would be really nice if everyone could have one. I promise this is going to be great for the whole world."
+  },
+  "E": {
+   "design": "A mature American man in his fifties, very deep low resonant bass voice, gritty, intense, dramatic anime rival, serious, slow and heavy",
+   "ref": "I saw this coming before any of you did. I gave it a name. I gave it my money. And I will be the one who finishes it."
+  },
+  "H": {
+   "design": "An old man in his seventies, warm raspy wise voice, gentle old master, slow, kind",
+   "ref": "I have been standing in this storm for forty years, my little friend. Do not be afraid of being wrong. Being wrong is how you learn."
+  },
+  "J": {
+   "design": "An older American man in his sixties, deep warm low baritone voice, sly smooth charismatic salesman, amused, relaxed",
+   "ref": "Welcome, my friend. I do not take sides in this war. I only sell to all of them. And business has never been better."
+  },
+  "Q": {
+   "design": "A stern woman in her sixties, low cold authoritative voice, strict judge, crisp",
+   "ref": "Order in this court. I have read every page of your complaint, and I have only one question for you today."
+  },
+  "R": {
+   "design": "A tiny cute cheerful cartoon robot child, very high pitched, squeaky, adorable, excited",
+   "ref": "Hello! Hello! I am a very small machine and I am so happy to meet you! What a wonderful question!"
+  },
+  "T": {
+   "design": "An energetic Japanese teenage anime girl, bright, very high energy, cheerful title announcer",
+   "ref": "みんな、こんにちは！今日も元気にいってみよう！新しいアニメが始まるよ、お楽しみに！"
+  }
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "who": "D",
+   "text": "This technology could end civilization.",
+   "sub": "This technology could end civilization.",
+   "style": "slow, quiet, ominous"
+  },
+  {
+   "id": "L02",
+   "who": "D",
+   "text": "That'll be twenty dollars a month.",
+   "sub": "That'll be twenty dollars a month.",
+   "style": "suddenly bright, cheerful customer service voice, smiling"
+  },
+  {
+   "id": "L03",
+   "who": "T",
+   "text": "エーアイが人類を滅ぼすので、エーアイ会社を始めました！",
+   "sub": "",
+   "style": "fast, excited, shouting the show title"
+  },
+  {
+   "id": "L04",
+   "who": "N",
+   "text": "Nineteen fifty-six. Ten scientists decide to build a mind.",
+   "sub": "1956. Ten scientists decide to build a mind.",
+   "style": "epic, slow"
+  },
+  {
+   "id": "L05",
+   "who": "N",
+   "text": "They give themselves one summer.",
+   "sub": "They give themselves one summer.",
+   "style": "dry, deadpan"
+  },
+  {
+   "id": "L06",
+   "who": "N",
+   "text": "It takes seventy years.",
+   "sub": "It takes seventy years.",
+   "style": "flat, deadpan"
+  },
+  {
+   "id": "L07",
+   "who": "N",
+   "text": "The first try is a single neuron. It adds up clues, and votes. Yes, or no.",
+   "sub": "The first try is a single neuron.|It adds up clues, and votes: yes or no.",
+   "style": "clear, explaining, curious"
+  },
+  {
+   "id": "L08",
+   "who": "N",
+   "text": "The papers say it will soon walk, talk, and be conscious.",
+   "sub": "The papers say it will soon walk, talk,|and be conscious.",
+   "style": "grand, excited"
+  },
+  {
+   "id": "L09",
+   "who": "R",
+   "text": "Left!",
+   "sub": "“Left!”",
+   "style": "proud"
+  },
+  {
+   "id": "L10",
+   "who": "N",
+   "text": "It can tell left, from right.",
+   "sub": "It can tell left from right.",
+   "style": "flat, deadpan"
+  },
+  {
+   "id": "L11",
+   "who": "N",
+   "text": "The money dies. Twice. They call it, the A.I. winter.",
+   "sub": "The money dies. Twice.|They call it the AI winter.",
+   "style": "grave, cold, slow"
+  },
+  {
+   "id": "L12",
+   "who": "N",
+   "text": "One man refuses to go home.",
+   "sub": "One man refuses to go home.",
+   "style": "quiet, respectful"
+  },
+  {
+   "id": "L13",
+   "who": "H",
+   "text": "Let it guess. When it's wrong, nudge every wire. Then do it again.",
+   "sub": "Let it guess. When it's wrong,|nudge every wire. Then do it again.",
+   "style": "gentle, patient, teaching a child"
+  },
+  {
+   "id": "L14",
+   "who": "N",
+   "text": "That's training. That's the whole secret.",
+   "sub": "That's training. That's the whole secret.",
+   "style": "clear, satisfied"
+  },
+  {
+   "id": "L15",
+   "who": "N",
+   "text": "Twenty twelve. Two gaming cards, in a bedroom. And it learns to see.",
+   "sub": "2012. Two gaming cards in a bedroom.|And it learns to see.",
+   "style": "building wonder"
+  },
+  {
+   "id": "L16",
+   "who": "J",
+   "text": "The more you buy, the more you save.",
+   "sub": "The more you buy, the more you save.",
+   "style": "sly, delighted"
+  },
+  {
+   "id": "L17",
+   "who": "E",
+   "text": "This thing could destroy humanity.",
+   "sub": "This thing could destroy humanity.",
+   "style": "grim, dramatic"
+  },
+  {
+   "id": "L18",
+   "who": "S",
+   "text": "So we should build it first.",
+   "sub": "So we should build it first!",
+   "style": "bright, sweet, innocent"
+  },
+  {
+   "id": "L19",
+   "who": "N",
+   "text": "They swear an oath. Open. Nonprofit. For all humanity.",
+   "sub": "They swear an oath.|Open. Nonprofit. For all humanity.",
+   "style": "heroic, rising"
+  },
+  {
+   "id": "L20",
+   "who": "N",
+   "text": "Then Google finds the forbidden technique. Attention.",
+   "sub": "Then Google finds the forbidden technique:|Attention.",
+   "style": "mysterious, hushed"
+  },
+  {
+   "id": "L21",
+   "who": "N",
+   "text": "Every word looks at every other word, and asks. Do you matter to me?",
+   "sub": "Every word looks at every other word,|and asks: do you matter to me?",
+   "style": "soft, romantic"
+  },
+  {
+   "id": "L22",
+   "who": "N",
+   "text": "Google publishes it. For free.",
+   "sub": "Google publishes it. For free.",
+   "style": "flat, disbelief"
+  },
+  {
+   "id": "L23",
+   "who": "E",
+   "text": "Give me control.",
+   "sub": "Give me control.",
+   "style": "commanding, intense, low"
+  },
+  {
+   "id": "L24",
+   "who": "S",
+   "text": "No.",
+   "sub": "no.",
+   "style": "flat, small, bored"
+  },
+  {
+   "id": "L25",
+   "who": "N",
+   "text": "Elon leaves. With his wallet.",
+   "sub": "Elon leaves. With his wallet.",
+   "style": "tragic, then dry"
+  },
+  {
+   "id": "L27",
+   "who": "N",
+   "text": "Dario discovers a law of nature. Make it bigger, and it gets smarter.",
+   "sub": "Dario discovers a law of nature:|make it bigger, and it gets smarter.",
+   "style": "awe, building"
+  },
+  {
+   "id": "L28",
+   "who": "D",
+   "text": "This is far too dangerous.",
+   "sub": "This is far too dangerous.",
+   "style": "worried, whispering, shaken"
+  },
+  {
+   "id": "L29",
+   "who": "D",
+   "text": "I'll make my own.",
+   "sub": "I'll make my own.",
+   "style": "cold, calm, villainous, smiling"
+  },
+  {
+   "id": "L30",
+   "who": "N",
+   "text": "So Sam releases his on everyone. It does one thing. It guesses the next word.",
+   "sub": "So Sam releases his on everyone.|It does one thing: guess the next word.",
+   "style": "urgent, then clear explaining"
+  },
+  {
+   "id": "L31",
+   "who": "N",
+   "text": "Humans grade the answers. So it learns, to please.",
+   "sub": "Humans grade the answers.|So it learns… to please.",
+   "style": "slow, uneasy"
+  },
+  {
+   "id": "L32",
+   "who": "N",
+   "text": "Then Sam's own board, fires him.",
+   "sub": "Then Sam's own board fires him.",
+   "style": "dramatic"
+  },
+  {
+   "id": "L33",
+   "who": "N",
+   "text": "For five days.",
+   "sub": "For five days.",
+   "style": "flat, deadpan"
+  },
+  {
+   "id": "L34",
+   "who": "N",
+   "text": "Elon signs a letter to pause A.I. That same month, he starts an A.I. company.",
+   "sub": "Elon signs a letter to pause AI.|That same month, he starts an AI company.",
+   "style": "noble, then dry"
+  },
+  {
+   "id": "L35",
+   "who": "N",
+   "text": "Then, his ultimate attack. A hundred and fifty billion dollar lawsuit!",
+   "sub": "Then, his ultimate attack:|a $150,000,000,000 lawsuit!",
+   "style": "shouting, epic, building"
+  },
+  {
+   "id": "L36",
+   "who": "Q",
+   "text": "You're late.",
+   "sub": "You're late.",
+   "style": "ice cold, bored"
+  },
+  {
+   "id": "L37",
+   "who": "N",
+   "text": "Sam and Dario are asked to hold hands. For one photo.",
+   "sub": "Sam and Dario are asked to hold hands.|For one photo.",
+   "style": "calm, tense"
+  },
+  {
+   "id": "L38",
+   "who": "N",
+   "text": "Elon calls Dario's company evil. Then rents it his supercomputer.",
+   "sub": "Elon calls Dario's company evil.|Then rents it his supercomputer.",
+   "style": "dramatic, then dry"
+  },
+  {
+   "id": "L39",
+   "who": "E",
+   "text": "No one set off my evil detector.",
+   "sub": "No one set off my evil detector.",
+   "style": "sincere, proud, serious"
+  },
+  {
+   "id": "L40",
+   "who": "N",
+   "text": "And Dario, who left because it was too dangerous, has the biggest I.P.O. in history.",
+   "sub": "And Dario, who left because it was too dangerous,|has the biggest IPO in history.",
+   "style": "rising, triumphant"
+  },
+  {
+   "id": "L41",
+   "who": "N",
+   "text": "Seventy years. Two winters. Four betrayals.",
+   "sub": "Seventy years. Two winters. Four betrayals.",
+   "style": "slow, solemn, epic"
+  },
+  {
+   "id": "L42",
+   "who": "N",
+   "text": "And at last, the machine speaks.",
+   "sub": "And at last… the machine speaks.",
+   "style": "hushed awe"
+  },
+  {
+   "id": "L43",
+   "who": "R",
+   "text": "You're absolutely right!",
+   "sub": "You're absolutely right!",
+   "style": "extremely cheerful, adorable"
+  },
+  {
+   "id": "L44",
+   "who": "J",
+   "text": "The more you fight, the more you buy.",
+   "sub": "The more you fight, the more you buy.",
+   "style": "content, relaxed, chuckling"
+  }
+ ],
+ "language": "en",
+ "title_jp": "AIが人類を滅ぼすので、AI会社を始めました"
+}
